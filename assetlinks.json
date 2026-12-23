@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.smartstudy296.twa",
+        "sha256_cert_fingerprints": ["1C:75:7D:4B:39:A7:84:37:44:51:23:F7:BE:A5:86:A6:3F:2E:F2:20:74:A7:95:3D:B0:22:5D:FD:1B:E3:29:62"]
+      }
+    }]
